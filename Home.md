@@ -5,10 +5,10 @@
 ## **[Python Projects](https://github.com/gautamwalve/Portfolio_Projects/wiki/Python-Projects)**
 ***
 
-## **Data Science Projects**
+## **[Data Science Projects](https://github.com/gautamwalve/Portfolio_Projects/wiki/Data-Science-Projects)**
 
 ***
 
-## **Ai and ML Projects**
+## **[Ai and ML Projects](https://github.com/gautamwalve/Portfolio_Projects/wiki/Ai-and-ML-Projects)**
 
 ***
