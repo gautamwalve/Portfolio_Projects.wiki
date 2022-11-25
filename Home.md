@@ -2,8 +2,7 @@
 ***
 
 
-## **Python Projects**
-
+## **[Python Projects](https://github.com/gautamwalve/Portfolio_Projects/wiki/Python-Projects)**
 ***
 
 ## **Data Science Projects**
