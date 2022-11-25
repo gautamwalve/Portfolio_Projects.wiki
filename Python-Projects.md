@@ -1,6 +1,6 @@
 ### Dice-Rolling Simulator
 > Created Date: 26 - November -2022 <br>
-> Version: 1.0 <be>
+> Version: 1.0 <br>
 > Complexity : Simple <br>
 >A Simple Program to function as a normal dice in which the user rolls a die and a random number gets shown on the screen. 
 
