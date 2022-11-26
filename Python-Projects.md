@@ -4,11 +4,11 @@
 ***
 ## **Level : Beginner**
 
-### Random Number Generator
+### Random Number Guessing
 > Created Date: 26 - November - 2022 <br>
 > Version: 1.0 <br>
 > Complexity : Simple <br>
-> Random number generation is a process by which, often by means of a random number generator, a sequence of numbers or symbols that cannot be reasonably predicted better than by random chance is generated
+> A simple guessing game where the computer will generate a random number between 1 to 10, and the user has to guess it in x attempts.
 
 ### Dice-Rolling Simulator
 > Created Date: 26 - November -2022 <br>
